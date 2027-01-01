@@ -2,7 +2,7 @@ module github.com/grafana/xk6-subcommand-example
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/spf13/cobra v1.4.0
